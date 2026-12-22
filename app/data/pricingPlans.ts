@@ -23,7 +23,7 @@ export const planBase: PricingPlan[] = [
     subtitle: 'Mulai belajar vibe coding dari nol.',
     originalPrice: '142.000',
     price: '99.000',
-    checkoutUrl: 'https://akses.codingtengahmalam.com/co-mahir-vibe-coding',
+    checkoutUrl: 'https://codingtengahmalam.com/course/mahir-vibe-coding',
     socialProofProductLabel: 'Paket Lite (ebook)',
     benefits: [
       'Ebook "Mahir Vibe Coding"',
@@ -39,7 +39,7 @@ export const planBase: PricingPlan[] = [
     subtitle: 'Belajar + langsung praktik dari source code nyata.',
     originalPrice: '215.000',
     price: '150.000',
-    checkoutUrl: 'https://akses.codingtengahmalam.com/co-mahir-vibe-coding',
+    checkoutUrl: 'https://codingtengahmalam.com/course/mahir-vibe-coding',
     socialProofProductLabel: 'Paket Pro (ebook + source code)',
     benefits: [
       { text: 'Semua di paket Lite, plus:', isHeading: true },
@@ -56,7 +56,7 @@ export const planBase: PricingPlan[] = [
     subtitle: 'Mau serius? Langsung dibimbing.',
     originalPrice: '429.000',
     price: '300.000',
-    checkoutUrl: 'https://akses.codingtengahmalam.com/co-mahir-vibe-coding',
+    checkoutUrl: 'https://codingtengahmalam.com/course/mahir-vibe-coding',
     socialProofProductLabel: 'Paket Ultimate (ebook + source code + konsultasi)',
     benefits: [
       { text: 'Semua di paket Pro, plus:', isHeading: true },
